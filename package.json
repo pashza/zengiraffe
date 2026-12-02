@@ -1,0 +1,48 @@
+{
+  "name": "zen-giraffe",
+  "private": true,
+  "version": "0.2.0",
+  "description": "Zen Giraffe — local posture & focus coach (MediaPipe, offline-first)",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node scripts/fetch-models.mjs",
+    "models": "node scripts/fetch-models.mjs",
+    "dev": "vite",
+    "build": "node scripts/fetch-models.mjs && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "tauri": "tauri",
+    "icons": "node scripts/sync-web-icons.mjs",
+    "icons:desktop": "node scripts/sync-web-icons.mjs && tauri icon public/giraffe.png",
+    "tauri:init": "node scripts/init-tauri.mjs",
+    "dev:desktop": "tauri dev",
+    "build:desktop": "tauri build",
+    "build:desktop:win": "tauri build --bundles nsis",
+    "clean:desktop": "cargo clean --manifest-path src-tauri/Cargo.toml"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^0.10.21",
+    "@tauri-apps/api": "2.11.1",
+    "@tauri-apps/plugin-autostart": "2.5.1",
+    "@tauri-apps/plugin-notification": "2.3.3",
+    "@tauri-apps/plugin-os": "2.3.2",
+    "@vercel/analytics": "^2.0.1",
+    "@vercel/speed-insights": "^2.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zustand": "^5.0.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.14",
+    "@tauri-apps/cli": "^2.11.4",
+    "@types/node": "^22.13.0",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "sharp": "^0.33.5",
+    "tailwindcss": "^4.0.14",
+    "typescript": "~5.7.2",
+    "vite": "^6.2.0",
+    "vite-plugin-pwa": "^0.21.1"
+  }
+}

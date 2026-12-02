@@ -1,0 +1,26 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+*.log
+.vscode/*
+!.vscode/extensions.json
+dev-dist
+.vercel
+src-tauri/target
+# Large binary assets — restored via `npm run models` / postinstall
+public/models/*.task
+public/mediapipe/wasm/*
+
+src-tauri/gen
+src-tauri/target
+Cargo.lock
+.dev-err.txt
+.dev-out.txt
+build-exit.txt
+bundle-artifacts.txt
+build-desktop.bat
+build-desktop.sh
+
+

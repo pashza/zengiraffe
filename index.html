@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/icon-32.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/giraffe.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f6f1" />
+    <title>Zen Giraffe — Private On-Device Posture &amp; Focus Companion</title>
+    <meta
+      name="description"
+      content="Do focused work without forgetting your body. Zen Giraffe pairs focus blocks with private, on-device webcam posture coaching, eye-strain cues, and gentle Zen chimes. No cloud, no account."
+    />
+    <meta name="application-name" content="Zen Giraffe" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://zengiraffe.me/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Zen Giraffe" />
+    <meta property="og:url" content="https://zengiraffe.me/" />
+    <meta property="og:title" content="Zen Giraffe — Do focused work without forgetting your body" />
+    <meta
+      property="og:description"
+      content="A private work companion that pairs focus blocks with on-device posture, eye-care, and movement cues. Processed 100% locally on your device."
+    />
+    <meta property="og:image" content="https://zengiraffe.me/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Zen Giraffe — Private on-device posture and focus coach" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Zen Giraffe — Do focused work without forgetting your body" />
+    <meta
+      name="twitter:description"
+      content="Private, on-device posture coach, focus blocks, and eye-care cues. Works offline in your browser or desktop tray."
+    />
+    <meta name="twitter:image" content="https://zengiraffe.me/og-image.png" />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Zen Giraffe",
+        "url": "https://zengiraffe.me/",
+        "image": "https://zengiraffe.me/og-image.png",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Web, Windows, macOS, Linux",
+        "description": "Private, on-device posture and focus companion that pairs intentional work intervals with webcam posture calibration, eye-strain signals, and gentle audio nudges.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "100% local on-device MediaPipe posture and gaze analysis",
+          "Personal posture baseline calibration across laptop, top, desk, and side camera angles",
+          "Focus interval timer with gentle WebAudio Zen chimes",
+          "Optional blink rate, eye-strain, and fatigue signals with low-light pause",
+          "Local IndexedDB history with JSON and CSV export"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

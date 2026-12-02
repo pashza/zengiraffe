@@ -1,0 +1,20 @@
+# Zen Giraffe
+
+> Do focused work without forgetting your body. Zen Giraffe (https://zengiraffe.me) is a free, private, on-device posture and focus companion for healthier screen work.
+
+## Overview
+
+Zen Giraffe pairs intentional focus blocks with real-time posture, eye-strain, and recovery cues powered entirely on-device via MediaPipe Pose and Face Landmarker (WebAssembly + WebGL). Camera frames never leave the user's device, no account is required, and the app works offline as an installable Progressive Web App (PWA) or native Tauri desktop app (Windows, macOS, Linux).
+
+## Core Capabilities
+
+- **Focus Blocks & Recovery Resets**: Intentional work intervals paired with 5-minute physical resets, backed by ergonomic and cognitive break research.
+- **Personal Posture Calibration**: Samples the user's comfortable upright posture for 6 seconds and scores live alignment against their personal baseline across laptop (chin), top-of-monitor, desk, and side camera angles.
+- **On-Device Eye & Fatigue Signals (Optional)**: Tracks blink rate (adaptive Eye Aspect Ratio + face blendshapes), continuous screen gaze time, and fatigue cues, automatically pausing in low light or when the user steps away from the desk.
+- **Gentle Zen Audio Nudges**: Synthesized WebAudio chimes (Psy triangle, Zen gong, Singing bowl, Wind chime) and OS/desktop notifications with configurable grace period and cooldown.
+- **Local Wellbeing Insights & Export**: Per-minute aggregates stored locally in IndexedDB with 1-year rolling retention, daily rhythm heatmap, hourly attention profile, and full JSON/CSV data export.
+
+## Links
+
+- Website & Web App: https://zengiraffe.me/
+- Source Code & Desktop Releases: https://github.com/pashza/zengiraffe
